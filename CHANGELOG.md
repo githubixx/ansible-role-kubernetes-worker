@@ -1,5 +1,10 @@
 # Changelog
 
+## Unreleased
+
+- **UPDATE**
+  - document the ansible.posix collection required by standalone ansible-core controllers
+
 ## 33.0.1+1.36.7
 
 - **UPDATE**

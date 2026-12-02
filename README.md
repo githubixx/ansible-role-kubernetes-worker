@@ -92,6 +92,12 @@ See full [CHANGELOG.md](https://github.com/githubixx/ansible-role-kubernetes-wor
 
 ## Installation
 
+On an ansible-core controller, install the collection used to manage swap:
+
+```sh
+ansible-galaxy collection install ansible.posix
+```
+
 - Directly download from Github (Change into Ansible roles directory before cloning. You can figure out the role path by using `ansible-config dump | grep DEFAULT_ROLES_PATH` command):
 `git clone https://github.com/githubixx/ansible-role-kubernetes-worker.git githubixx.kubernetes_worker`
 
